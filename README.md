@@ -2,8 +2,8 @@
 
 Associate AI & ML Engineer | Full Stack Developer | Responsible AI Advocate
 
-[![Portfolio](https://shields.io)](https://vercel.app)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Portfolio](https://shields.io)]([https://vercel.app](https://ganesh-portfolio-beige.vercel.app/))
+[![LinkedIn](https://shields.io)](www.linkedin.com/in/r-ganesh-)
 [![Email](https://shields.io)](mailto:sriganeshkv1@gmail.com)
 
 ---
