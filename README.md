@@ -74,7 +74,7 @@ FinTech platform classifying live NSE/BSE market sentiment via FinBERT, feeding 
 **[🎓 DSU AI&ML Department Portal](https://github.com/Gxneshex/dsu-aiml-portal)**
 `Node.js · Express.js · Render`
 Full-stack academic operations portal managing 100+ student records through RESTful APIs.
-🔗 [Live Demo](https://dsu-aiml-portal.onrender.com)
+🔗 [Live Demo]([https://dsu-aiml-portal.vercel.app/])
 
 **⚖️ Ethical AI: Bias Detection in ML**
 `Python · Fairlearn · AIF360`
