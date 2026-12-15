@@ -1,94 +1,152 @@
-<h1 align="center">Hi, I'm R Ganesh 👋</h1>
-<h3 align="center">AI & ML Engineer · Full Stack Developer · Responsible AI Advocate</h3>
+<!-- ===================== HERO ===================== -->
+<div align="center">
 
-<p align="center">
-  <a href="https://ganesh-portfolio-beige.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/r-ganesh-">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sriganeshkv1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Gxneshex">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=R%20Ganesh&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Responsible%20AI%20Advocate&descSize=16&descAlignY=60" width="100%" />
 
----
+<a href="https://github.com/Gxneshex">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=Building+transparent%2C+fair%2C+accessible+AI;Fairness-aware+ML+%2B+explainability;FinTech+%C2%B7+FastAPI+%C2%B7+FinBERT+%C2%B7+React" alt="Typing SVG" />
+</a>
 
-### 🚀 About Me
+<br/><br/>
 
-B.Tech Artificial Intelligence & Machine Learning student (2023–2027) at Dhanalakshmi Srinivasan University, bridging robust software engineering with ethical, explainable data science.
+**[About](#-about)** &nbsp;·&nbsp; **[Research](#-research)** &nbsp;·&nbsp; **[Projects](#-featured-projects)** &nbsp;·&nbsp; **[Stack](#-tech-stack)** &nbsp;·&nbsp; **[Experience](#-virtual-experience)** &nbsp;·&nbsp; **[Contact](#-get-in-touch)**
 
-- 🔭 **Currently building:** `QuantSense` — an AI-powered stock sentiment & portfolio risk analyzer using FinBERT and FastAPI
-- 📜 **Research:** *"Breaking the Fairness-Accuracy Trade-off: Exponentiated Gradient Framework for Bias-Aware Credit Scoring with SHAP Interpretability"* — presented at AIIMS 4.0, SRM Institute (2026)
-- 🏆 **Achievements:** 3rd Place, IDEATHON 2025 — Ethical AI system design
-- 🎖️ NCC 'A' Grade Certificate holder
-- 🌱 **Exploring:** LLM pretraining, MoE architectures, and small-model training (nanoGPT, OLMo, Pythia)
+<br/>
 
----
+<a href="https://ganesh-portfolio-beige.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/r-ganesh-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:sriganeshkv1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Gxneshex"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-### ⚙️ Tech Stack
+</div>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /><br/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fairlearn-4B8BBE?style=flat-square" />
-  <img src="https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI%20Fairness%20360-052FAD?style=flat-square&logo=ibm&logoColor=white" /><br/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /><br/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-</p>
+<br/>
 
----
+<!-- ===================== ABOUT ===================== -->
+## 🚀 About
 
-### 📌 Featured Projects
+<table>
+<tr>
+<td width="62%" valign="top">
 
-**[💳 Bias-Aware Credit Risk Scoring System](https://github.com/Gxneshex/bias-aware-credit-risk)**
-`Python · Fairlearn · SHAP · Flask · Render`
-Fairness-aware credit model trained on 30,000+ records using Exponentiated Gradient, cutting demographic bias by ~20% while holding 82% accuracy — with SHAP explainability layered on top.
-🔗 [Live Demo](https://bias-aware-credit-risk-scoring.onrender.com)
+B.Tech **Artificial Intelligence & Machine Learning** student (2023–2027) at Dhanalakshmi Srinivasan University, bridging robust software engineering with ethical, explainable data science.
 
-**[📊 QuantSense — Stock Sentiment & Risk Analyzer](https://github.com/Gxneshex)** *(in development)*
-`React · Vite · FinBERT · FastAPI · XGBoost`
-FinTech platform classifying live NSE/BSE market sentiment via FinBERT, feeding an XGBoost model that produces a 0–100 explainable portfolio risk score. MVP targeted Q3 2026.
+- 🔭 **Building:** `QuantSense`, an AI-powered stock sentiment & portfolio risk analyzer (FinBERT + FastAPI)
+- 🌱 **Exploring:** LLM pretraining, MoE architectures, small-model training (nanoGPT, OLMo, Pythia)
+- 🎖️ **NCC 'A' Grade** certificate holder
 
-**[🎓 DSU AI&ML Department Portal](https://github.com/Gxneshex/dsu-aiml-portal)**
-`Node.js · Express.js · Render`
-Full-stack academic operations portal managing 100+ student records through RESTful APIs.
-🔗 [Live Demo](https://dsu-aiml-portal.vercel.app)
+</td>
+<td width="38%" valign="top" align="center">
 
-**⚖️ Ethical AI: Bias Detection in ML**
-`Python · Fairlearn · AIF360`
-Bias detection pipeline improving fairness scores by 15% across models — presented at IDEATHON 2025, placing 3rd among 50+ teams.
+### 🏆 Highlights
 
----
+**🥉 3rd Place**
+IDEATHON 2025
+*Ethical AI system design*
 
-### 🏢 Virtual Experience
+**📄 IEEE Paper**
+AIIMS 4.0, SRM Institute (2026)
 
-`JPMorgan Chase` Investment Banking Simulation · `Deloitte` Technology Simulation · `Accenture` Data Analytics Simulation · `Tata` Data Visualisation Simulation
+**82%** accuracy · **~20%** less bias
 
----
+</td>
+</tr>
+</table>
 
-### 📈 GitHub Stats
+<!-- ===================== RESEARCH ===================== -->
+## 📜 Research
+
+> **"Breaking the Fairness-Accuracy Trade-off: Exponentiated Gradient Framework for Bias-Aware Credit Scoring with SHAP Interpretability"**
+> Presented at **AIIMS 4.0**, SRM Institute (2026)
+
+<!-- ===================== PROJECTS ===================== -->
+## 📌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 Bias-Aware Credit Risk Scoring
+`Python` `Fairlearn` `SHAP` `Flask` `Render`
+
+Fairness-aware credit model trained on **30,000+ records** using Exponentiated Gradient, cutting demographic bias by **~20%** while holding **82% accuracy**, with SHAP explainability on top.
+
+[**🔗 Live Demo**](https://bias-aware-credit-risk-scoring.onrender.com) &nbsp;·&nbsp; [**📂 Code**](https://github.com/Gxneshex/bias-aware-credit-risk)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 QuantSense *(in development)*
+`React` `Vite` `FinBERT` `FastAPI` `XGBoost`
+
+FinTech platform classifying live **NSE/BSE** market sentiment via FinBERT, feeding an XGBoost model that outputs a **0–100 explainable portfolio risk score**.
+
+[**📂 Code**](https://github.com/Gxneshex)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 DSU AI&ML Department Portal
+`Node.js` `Express.js` `Render`
+
+Full-stack academic operations portal managing **100+ student records** through RESTful APIs.
+
+[**🔗 Live Demo**](https://dsu-aiml-portal.vercel.app) &nbsp;·&nbsp; [**📂 Code**](https://github.com/Gxneshex/dsu-aiml-portal)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚖️ Ethical AI: Bias Detection in ML
+`Python` `Fairlearn` `AIF360`
+
+Bias detection pipeline improving fairness scores by **15%** across models. Presented at IDEATHON 2025, placing **3rd among 50+ teams**.
+
+</td>
+</tr>
+</table>
+
+<!-- ===================== STACK ===================== -->
+## ⚙️ Tech Stack
+
+<div align="center">
+
+<table>
+<tr><td align="right"><b>Languages</b></td><td>
+<img src="https://skillicons.dev/icons?i=py,cpp,c,js,html,css,postgres" />
+</td></tr>
+<tr><td align="right"><b>ML & Data</b></td><td>
+<img src="https://skillicons.dev/icons?i=pandas,numpy" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Fairlearn-4B8BBE?style=flat-square" />
+<img src="https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20Fairness%20360-052FAD?style=flat-square&logo=ibm&logoColor=white" />
+</td></tr>
+<tr><td align="right"><b>Backend & Frontend</b></td><td>
+<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,express,react,vite" />
+</td></tr>
+<tr><td align="right"><b>Tools & Cloud</b></td><td>
+<img src="https://skillicons.dev/icons?i=git,github,gcp" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" />
+</td></tr>
+</table>
+
+</div>
+
+<!-- ===================== EXPERIENCE ===================== -->
+## 🏢 Virtual Experience
+
+<div align="center">
+
+| 🏦 **JPMorgan Chase** | 🧭 **Deloitte** | 📈 **Accenture** | 📊 **Tata** |
+|:---:|:---:|:---:|:---:|
+| Investment Banking Simulation | Technology Simulation | Data Analytics Simulation | Data Visualisation Simulation |
+
+</div>
+
+<!-- ===================== STATS ===================== -->
+## 📈 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gxneshex&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -99,8 +157,20 @@ Bias detection pipeline improving fairness scores by 15% across models — prese
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gxneshex&theme=tokyonight&hide_border=true" />
 </p>
 
----
+<!-- ===================== CONTACT / FOOTER ===================== -->
+## 📬 Get in Touch
 
-<p align="center">
-  <i>Building transparent, fair, and accessible systems for the modern intelligent web.</i>
-</p>
+<div align="center">
+
+Open to **AI/ML** and **FinTech** opportunities. Let's build something.
+
+<a href="mailto:sriganeshkv1@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-sriganeshkv1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://ganesh-portfolio-beige.vercel.app/"><img src="https://img.shields.io/badge/Visit-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+
+<br/>
+
+<i>Building transparent, fair, and accessible systems for the modern intelligent web.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+
+</div>
