@@ -1,7 +1,7 @@
 <!-- ===================== HERO ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=R%20Ganesh&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Responsible%20AI%20Advocate&descSize=16&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=R%20Ganesh&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20ML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Responsible%20AI%20Advocate&descSize=16&descAlignY=60" width="100%" />
 
 <img src="https://wsrv.nl/?url=github.com/Gxneshex.png&w=300&h=300&fit=cover&mask=circle" width="150" alt="R Ganesh" />
 
